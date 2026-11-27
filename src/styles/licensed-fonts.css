@@ -1,0 +1,26 @@
+/*
+  Licensed display fonts, matching cheekykiwitravel.com.
+
+  Nocturne Serif and Sideroad Textured are commercial typefaces. Buy a web licence for this site,
+  put the WOFF2 files in /public/fonts/ with the names below, then uncomment the
+  `@import './licensed-fonts.css';` line at the top of app.css and rebuild.
+  Do not copy the files from another website: web font licences are per site.
+
+  Until then the site uses the free, self-hosted lookalikes named in the font tokens
+  (Fraunces for Nocturne Serif, Kaushan Script for Sideroad Textured).
+*/
+@font-face {
+  font-family: 'Nocturne Serif';
+  src: url('/fonts/NocturneSerif-ExtraBold.woff2') format('woff2');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Sideroad Textured';
+  src: url('/fonts/Sideroad-Textured.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
